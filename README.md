@@ -9,6 +9,15 @@ A small Claude Code plugin for the last step before a pull request: write up wha
 | Slash command | `/pr-ready:summarize-changes` | Lists every file touched on the current branch with a one-line description of each change, short enough to paste into a pull-request description. |
 | Subagent | `code-reviewer` | Reads the changed code and returns a short list of bugs, missing error handling and unclear names, grouped by severity. It can only read files, never edit them. |
 
+## Install it
+
+This repo is also its own marketplace. Inside Claude Code:
+
+```
+/plugin marketplace add thedripagency/claude-assemble-and-ship
+/plugin install pr-ready@pr-ready-tools
+```
+
 ## Try it locally
 
 From the root of this repo:
@@ -40,6 +49,7 @@ Name the agent when you ask. On a very small diff, a plain "review my changes" i
 ```
 .
 ├── .claude-plugin/
+│   ├── marketplace.json
 │   └── plugin.json
 ├── agents/
 │   └── code-reviewer.md

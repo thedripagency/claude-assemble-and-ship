@@ -1,0 +1,13 @@
+{
+  "name": "pr-ready-tools",
+  "owner": {
+    "name": "thedripagency"
+  },
+  "plugins": [
+    {
+      "name": "pr-ready",
+      "source": "./",
+      "description": "Get a branch ready for a pull request: summarise what changed and review the changed code."
+    }
+  ]
+}
